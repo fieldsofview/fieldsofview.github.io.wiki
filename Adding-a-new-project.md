@@ -1,4 +1,4 @@
-In order to create a new website page for a project the following details are necessary. Please provide the same to create the appropriate page. A new project page is created with the following file-name format __"yyyy-mm-dd-project-name.md"__ in the __"_posts/projects"__ folder. This is a YAML file with some basic entries for the design, project name etc., which is used by __Jekyll__ to generate the relevant HTML files. The following are mandatory entires that the YAML should have.
+In order to create a new website page for a project the following details are necessary. Please provide the same to create the appropriate page. A new project page is created with the following file-name format __"yyyy-mm-dd-project-name.md"__ in the __"\_posts/projects"__ folder. This is a YAML file with some basic entries for the design, project name etc., which is used by __Jekyll__ to generate the relevant HTML files. The following are mandatory entires that the YAML should have.
 
 1. __Title__: This is the title of the project.
 2. __Intended Audience__: Intended audience for the project.
@@ -6,7 +6,7 @@ In order to create a new website page for a project the following details are ne
 4. __Introduction__: A one line introduction about the project. This shows up in italics in the project page.
 5. __Description__: Description of the project not 600 – 800 words max.
 6. __Collaborations__: Collaborators and acknowledgements if any for the project. This is usually funders or teams that helped in development of the project.
-5. __image-thumb: In the _"img"_ folder, please create a image for the icon image on the “projects” section that will lead to the project page. Notice the name of the file in img folder has to be "project-name"-thumb.jpg. The project name is indicated in the permalink and ide values in the project mark-down file. __File dimensions is 500x500 pixels__. Put a grey overlay with 60% opacity. Text at _54 pt Bebas Neue Bold_.
+5. __image-thumb__: In the _"img"_ folder, please create a image for the icon image on the “projects” section that will lead to the project page. Notice the name of the file in img folder has to be "project-name"-thumb.jpg. The project name is indicated in the permalink and ide values in the project mark-down file. __File dimensions is 500x500 pixels__. Put a grey overlay with 60% opacity. Text at _54 pt Bebas Neue Bold_.
 6. __layout__: __"project-layout"__ is the value to be set. This is as per the design specified in the "_layouts" folder and will remain constant for all project types.
 7. __bg-url__: __"/img/background-project10.png"__ is set to the background image to be used for this project. A set is provided in the __"img"__ folder with a file name prefix of "background".
 8. __permalink__: "/projects/project-name/" is the format to set this value. Note that this will be used by Jekyll internally and thus set to the project title. 
@@ -26,7 +26,7 @@ The following is used by _Jekyll_ to generate cross-links and other meta-data.
 1. __type__: In case the project is a game, this specifies the type of game. The options are __Table-top, Web - based or Paper-based__.
 2. __duration__: Duration of game/workshop. This can be hours, months, days, etc.,
 3. __players__: In case the project is a game, teams, no of players etc.,
-4. __thread: Based on our discussion projects fall under one or more of these categories; __Policy Lab, School of Policy, Policy in Play__.
+4. __thread__: Based on our discussion projects fall under one or more of these categories; __Policy Lab, School of Policy, Policy in Play__.
 5. __tag__: description of the project type, usually falls under the following; __game, product, wscourses, simulation__
 
 ## Misc. purpose:
