@@ -1,4 +1,4 @@
-In order to create a new website page for a project the following details are necessary. Please provide the same to create the appropriate page. A new project page is created with the following file-name format __"yyyy-mm-dd-project-name.md"__ in the __"\_posts/projects"__ folder. This is a YAML file with some basic entries for the design, project name etc., which is used by __Jekyll__ to generate the relevant HTML files. The following are mandatory entires that the YAML should have.
+In order to create a new website page for a project the following details are necessary. Please provide the same to create the appropriate page. A new project page is created with the following file-name format __"yyyy-mm-dd-project-name.md"__ in the __"\_posts/projects"__ folder. This is a YAML file with some basic entries for the design, project name etc., which is used by __Jekyll__ to generate the relevant HTML files. The following are mandatory entires that the YAML should have. This generates the required page and the entry in the "projects" page automatically.
 
 1. __Title__: This is the title of the project.
 2. __Intended Audience__: Intended audience for the project.
@@ -28,6 +28,17 @@ The following is used by _Jekyll_ to generate cross-links and other meta-data.
 3. __players__: In case the project is a game, teams, no of players etc.,
 4. __thread__: Based on our discussion projects fall under one or more of these categories; __Policy Lab, School of Policy, Policy in Play__.
 5. __tag__: description of the project type, usually falls under the following; __game, product, wscourses, simulation__
+
+## Including the icon image in the projects page
+
+The icon image with the title is automatically placed by placing an image file with the name "<ide>-thumb.jpg" in the "img" folder of the website. That is, the image file should be a jpg file and should be named with the same name as the __ide__ of the project specified in the previous project page, which is usually the project title. Jekyll automatically picks up the image as a icon for that particular project and create the necessary hyperlink.
+
+The image file should have the following properties. 
+- jpeg file with extension "jpg"
+- Size of 500x500 px
+- Font Bebas Neue, 54Pt, Bold, Center Aligned
+
+In case of a normal image, one can use the preview tool or GIMP to apply a grey layer with 70% transparency to it. The text can then be written on it to produce the necessary image. 
 
 ## Misc. purpose:
 
